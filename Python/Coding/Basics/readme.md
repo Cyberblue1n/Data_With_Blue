@@ -12,3 +12,13 @@
 |Write a Python program to convert Celsius to Fahrenheit.|Datatypes |[View](./Q8.py)|
 |Write a Python program to concatenate two strings.|Datatypes |[View](./Q9.py)|
 |Write a Python program to check if a variable is of a specific data type.|Datatypes |[View](./Q10.py)|
+|Write a Python program to perform arithmetic operations.|Operators |[View](./Q11.py)|
+|Write a Python program to demonstrate comparison operators|Operators |[View](./Q12.py)|
+|Write a Python program to demonstrate logical operators |Operators |[View](./Q13.py)|
+|Write a Python program to calculate the square of a number.|Operators |[View](./Q14.py)|
+|Write a Python program to check if a number is even or odd.|Operators |[View](./Q15.py)|
+|Write a Python program to find the sum of the first n natural numbers.|Operators |[View](./Q16.py)|
+|Write a Python program to check if a year is a leap year.|Operators |[View](./Q17.py)|
+|Write a Python program to reverse a string.|Operators |[View](./Q18.py)|
+|Write a Python program to check if a string is a palindrome.|Operators |[View](./Q19.py)|
+|Write a Python program to sort a list of numbers |Operators |[View](./Q20.py)|
