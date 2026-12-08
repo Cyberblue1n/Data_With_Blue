@@ -2,5 +2,5 @@
 
 | Problem | Topic | Solution |
 |---|---|---|
-|Write a program to print "Hello, World!"|Syntax & Semantics |[View](./Q1.py)|
+|Sales Analysis |SQL Project |[View](./Sales_analysis.sql)|
 
